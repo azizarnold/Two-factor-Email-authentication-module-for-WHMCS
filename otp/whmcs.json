@@ -1,0 +1,25 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-security",
+  "name": "otp",
+  "license": "MIT",
+  "category": "security",
+  "description": {
+    "name": "OTP Email Authenticator",
+    "tagline": "Two-step login via one-time email code.",
+    "long": "After a successful username and password login, a one-time 6-digit code is sent to the user's registered email address. The code must be entered to complete sign-in.\n\nSecurity features: codes expire after 10 minutes, are stored as bcrypt hashes (never plaintext), are invalidated immediately after use, and accounts are locked for 15 minutes after 5 consecutive failed attempts."
+  },
+  "logo": {
+    "filename": "logo.png"
+  },
+  "support": {
+    "homepage": "",
+    "docs_url": ""
+  },
+  "authors": [
+    {
+      "name": "Community",
+      "homepage": ""
+    }
+  ]
+}
